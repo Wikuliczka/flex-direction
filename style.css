@@ -564,21 +564,33 @@ span {
 
 /* назва */
 .plan-name {
-    font-size: 24px;
-    margin-bottom: 10px;
+     
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 125%;
+color: #151515;
 }
 
 /* підзаголовок */
 .plan-subtitle {
-    font-size: 16px;
-    color: #888;
-    margin-bottom: 20px;
+ font-family: var(--font-family);
+font-weight: 400;
+font-size: 22px;
+color: #a9a9aa;
 }
 
 /* список */
 .plan-list {
     list-style: none;
     padding: 0;
+    margin-bottom: 20px;
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+color: #151515;
+    border-bottom: 1px dashed #000000;
+    padding-bottom: 20px;
     margin-bottom: 20px;
 }
 
@@ -589,31 +601,20 @@ span {
     display: flex;
     align-items: center;
 }
-
-/* кружечок перед текстом */
-.plan-item::before {
-    content: "✔️";
-    margin-right: 10px;
-    font-size: 12px;
-    color: white;
-    background: #6c63ff;
-    border-radius: 50%;
-    width: 18px;
-    height: 18px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
+ 
 
 /* ціна */
 .plan-price {
-    font-size: 16px;
-    margin: 20px 0;
+font-weight: 400;
+font-size: 18px;
 }
 
 .price {
-    font-size: 28px;
-    font-weight: bold;
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 32px;
+line-height: 125%;
+color: #161616;
 }
 
 /* кнопка */
@@ -627,7 +628,64 @@ span {
     font-size: 16px;
     transition: 0.3s;
 }
+ /* hover на карточку */
+.plan-card:hover {
+    background: #656293;
+    color: white;
+    transform: translateY(-10px);
+    transition: 0.3s;
+}
 
-.plan-btn:hover {
-    background: #554ee0;
+/* змінюємо потрібні елементи */
+.plan-card:hover .plan-name,
+.plan-card:hover .plan-item,
+.plan-card:hover .plan-price,
+.plan-card:hover .price,
+.plan-card:hover .plan-list {
+    color: white;
+}
+
+/* кнопка */
+.plan-card:hover .plan-btn {
+    background: white;
+    color: #656293;
+}
+ 
+.container {
+}
+.footer {
+    background-color: #656293; 
+}
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px auto;
+}
+.footer-right {
+}
+.footer-menu {
+    display: flex;
+    justify-content: flex-start;
+    align-items: end;
+    gap: 7px;
+    margin: 0 auto;
+}
+.footer-link {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+color: rgba(255, 255, 255, 0.7);
+}
+.footer-copy {
+    display: flex;
+    justify-content: flex-end;
+    align-items: end;
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+text-transform: capitalize;
+text-align: center;
+color: rgba(255, 255, 255, 0.7);
 }
