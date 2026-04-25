@@ -430,3 +430,204 @@ span {
     width: 266px;
     height: 71;
 }
+.box {}
+
+.box_block {
+    margin-top: 69px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+}
+
+.box_block-1 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 36px;
+    text-transform: capitalize;
+    text-align: center;
+    color: #000;
+    text-align: center;
+    margin-top: 66px;
+}
+
+.box__block-div {
+    width: 255px;
+    height: 251px;
+    border-radius: 5%;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.block-div__text {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    color: #151515;
+}
+
+.box__block-box {
+    width: 255px;
+    height: 251px;
+    border-radius: 5%;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.block-box__text {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    color: #151515;
+}
+
+.box__block-ra {
+    width: 255px;
+    height: 251px;
+    border-radius: 5%;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.block-ra__text {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    color: #151515;
+}
+
+.box__block-si {
+    width: 255px;
+    height: 251px;
+    border-radius: 5%;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.block-si__text {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    color: #151515;
+}
+
+/* загальний контейнер */
+.plans {
+    padding: 60px 20px;
+    background: #f5f5f7;
+    font-family: Arial, sans-serif;
+}
+
+/* блок з карточками */
+.plans-box {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* карточка */
+.plan-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    width: 280px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* назва */
+.plan-name {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* підзаголовок */
+.plan-subtitle {
+    font-size: 16px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+/* список */
+.plan-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+/* елемент списку */
+.plan-item {
+    margin-bottom: 12px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+/* кружечок перед текстом */
+.plan-item::before {
+    content: "✔️";
+    margin-right: 10px;
+    font-size: 12px;
+    color: white;
+    background: #6c63ff;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ціна */
+.plan-price {
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* кнопка */
+.plan-btn {
+    background: #656293;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.plan-btn:hover {
+    background: #554ee0;
+}
